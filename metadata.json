@@ -1,0 +1,8 @@
+{
+  "name": "Cosmic Cupid",
+  "description": "An interactive Magic Mirror experience using hand gestures to control a particle starfield and Gemini to generate cosmic poetry.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
